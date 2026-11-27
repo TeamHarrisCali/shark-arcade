@@ -1,5 +1,7 @@
 # Shark Arcade
 
+> **AI-generated project.** All of the code and documentation in this repository were written by an AI coding assistant ([Claude Code](https://claude.com/claude-code)), directed and tested on real hardware by a human. Review it before relying on it.
+
 **Turning a pocket Wi-Fi/Bluetooth pentest gadget into a pocket arcade and everyday tool.**
 
 The [BLEShark Nano](https://docs.infishark.com/) is a palm-sized wireless security multi-tool built around a Seeed XIAO ESP32-C3, a tiny 0.66" OLED and three buttons. Shark Arcade is a from-scratch replacement firmware that drops every attack feature and keeps the hardware: 13 games, desk tools, a Bluetooth presentation clicker and media remote, a learning IR remote, and a set of Wi-Fi diagnostics, all driven by three buttons on a 64×48 pixel screen.
