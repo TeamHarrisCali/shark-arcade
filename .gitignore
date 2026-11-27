@@ -1,0 +1,15 @@
+# PlatformIO build output and downloaded libraries
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Flash dumps and crash dumps (can contain device data such as saved Wi-Fi passwords)
+*.bin
+*.elf
